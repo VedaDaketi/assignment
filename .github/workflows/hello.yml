@@ -1,0 +1,16 @@
+name: My First Action  # Name shown in GitHub UI
+
+on: [push]  # Triggers on code pushes to any branch
+
+jobs:
+  test:
+    runs-on: ubuntu-latest  # Free GitHub-provided computer (runner)
+    steps:
+      - name: Checkout code  # Grabs your repo files
+        uses: actions/checkout@v4  # Reusable action from GitHub
+
+      - name: 23f1000060@ds.study.iitm.ac.in  # Your required step name
+        run: echo "Hello from Veda's action!"  # Simple command that runs
+
+      - name: List files  # Bonus step to see it worked
+        run: ls -la
